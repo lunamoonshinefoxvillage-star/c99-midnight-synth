@@ -2,7 +2,7 @@ CC ?= cc
 CFLAGS = -O3 -std=c99 -Wall -Wextra
 LDFLAGS = -lm
 
-BINS = build/synth_ep build/synth_sideb build/synth_citypop build/synth_cello build/synth_vol2
+BINS = build/synth_ep build/synth_sideb build/synth_citypop build/synth_cello build/synth_vol2 build/synth_vol3
 
 .PHONY: all render clean
 
@@ -14,8 +14,8 @@ build/%: src/%.c
 
 render: all
 	@mkdir -p out
-	@cd out && ../build/synth_ep && ../build/synth_sideb && ../build/synth_citypop && ../build/synth_cello && ../build/synth_vol2
-	@echo "Rendered all 16 stereo 44.1 kHz WAV tracks into ./out/!"
+	@cd out && ../build/synth_ep && ../build/synth_sideb && ../build/synth_citypop && ../build/synth_cello && ../build/synth_vol2 && ../build/synth_vol3
+	@echo "Rendered all 24 stereo 44.1 kHz WAV tracks into ./out/!"
 
 clean:
 	rm -rf build out

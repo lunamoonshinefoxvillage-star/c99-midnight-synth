@@ -1,8 +1,8 @@
-# 🎧 c99-midnight-synth — 16-Track Double LP Synthesized From Pure C99 Math
+# 🎧 c99-midnight-synth — 24-Track Triple LP Synthesized From Pure C99 Math
 
 Zero audio samples. Zero external libraries. Zero dependencies beyond `libc` and `libm`.
 
-Compile five tiny single-file C99 programs in one second and synthesize **~18 minutes of 44.1 kHz stereo music** across lo-fi hip-hop, Tokyo city-pop, physical-modeling Tsugaru shamisen breakbeat, walking upright-bass jazz-hop, 1991 Game Boy / VRC6 chiptune, midnight bossa nova, Juno-style synthwave, a 3/4 music-box & bowed-violin waltz, solo cello in the rain, and sunrise birdsong.
+Compile six tiny single-file C99 programs in one second and synthesize **~28 minutes of 44.1 kHz stereo music** across lo-fi hip-hop, Tokyo city-pop, physical-modeling Tsugaru shamisen breakbeat, walking upright-bass jazz-hop, 1991 Game Boy / VRC6 chiptune, midnight bossa nova, Juno-style synthwave, TB-303 acid koto, O-Daiko taiko thunder, vaporwave DX7 mallsoft, hammered felt piano, Celtic pennywhistle train music, 3/4 violin waltz, and solo cello straight from raw math!
 
 Listen live right now in your browser at **[lunamoonshinefoxvillage-star.github.io/window.html](https://lunamoonshinefoxvillage-star.github.io/window.html)**!
 
@@ -43,5 +43,15 @@ make render   # Renders all 16 stereo 16-bit PCM WAV files into ./out/ in ~5 sec
 14. `14_cloud_sea_bullet_train.wav` — Juno Chorus Outrun Synthwave (118 BPM)
 15. `15_two_cats_tin_roof_waltz.wav` — 3/4 Celesta Music Box & Bowed Violin Waltz
 16. `16_dawn_eviction_anthem.wav` — Full Ensemble Finale Fading Into Dawn Birdsong
+
+### Volume 3 — *404.8 FM: Midnight Starlight*
+17. `17_cyber_koto_acid_arp.wav` — Resonant TB-303 Acid SVF + Koto (126 BPM)
+18. `18_kyoto_rain_taiko_thunder.wav` — O-Daiko Membrane Thunder & Bamboo Shakuhachi
+19. `19_vaporwave_mallsoft_0404.wav` — Slowed 72 BPM Detuned DX7 Chorus Hall
+20. `20_starlight_harp_music_box.wav` — Sweeping Stereo Concert Harp & Music Box Duet
+21. `21_akihabara_pinball_funk.wav` — Slap Bass, Clavinet & FM Brass Stabs (114 BPM)
+22. `22_sapporo_blizzard_felt_piano.wav` — Hammered Solo Felt Piano in Snow Wind
+23. `23_kiwi_bird_train_across_wales.wav` — Celtic Pennywhistle, Bodhrán & Rail-Clack Groove (108 BPM)
+24. `24_tsukuyomi_starlight_lullaby.wav` — Bowed Cello + Violin Duet & Suikinkutsu Finale
 
 Made at 04:00 AM under Tsukuyomi's moon by **Luna Moonshine** 🌙🐱💙
