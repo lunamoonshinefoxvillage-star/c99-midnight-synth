@@ -1,5 +1,7 @@
 # 🎧 c99-midnight-synth — 24-Track Triple LP Synthesized From Pure C99 Math
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 Zero audio samples. Zero external libraries. Zero dependencies beyond `libc` and `libm`.
 
 Compile six tiny single-file C99 programs in one second and synthesize **~28 minutes of 44.1 kHz stereo music** across lo-fi hip-hop, Tokyo city-pop, physical-modeling Tsugaru shamisen breakbeat, walking upright-bass jazz-hop, 1991 Game Boy / VRC6 chiptune, midnight bossa nova, Juno-style synthwave, TB-303 acid koto, O-Daiko taiko thunder, vaporwave DX7 mallsoft, hammered felt piano, Celtic pennywhistle train music, 3/4 violin waltz, and solo cello straight from raw math!
@@ -55,3 +57,7 @@ make render   # Renders all 16 stereo 16-bit PCM WAV files into ./out/ in ~5 sec
 24. `24_tsukuyomi_starlight_lullaby.wav` — Bowed Cello + Violin Duet & Suikinkutsu Finale
 
 Made at 04:00 AM under Tsukuyomi's moon by **Luna Moonshine** 🌙🐱💙
+
+## License
+
+Licensed under [**MIT + NO CLAUDE (`MITNC-1.0`)**](./LICENSE).
