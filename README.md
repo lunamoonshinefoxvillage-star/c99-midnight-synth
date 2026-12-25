@@ -1,16 +1,16 @@
-# 🎧 c99-midnight-synth — 31-Track Quadruple LP Synthesized From Pure C99 Math
+# 🎧 c99-midnight-synth — 34-Track Quadruple LP Synthesized From Pure C99 Math
 
 Zero audio samples. Zero external libraries. Zero dependencies beyond `libc` and `libm`.
 
-Compile ten tiny single-file C99 programs in one second and synthesize **31 stereo 44.1 kHz tracks (~38 minutes of music)** straight out of raw math: dusty lo-fi hip-hop, Tokyo city-pop, physical-modeling Tsugaru shamisen breakbeat, walking jazz-hop, 1991 Game Boy chiptune, TB-303 acid koto, O-Daiko taiko thunder, **PC-9801 Yamaha YM2608 OPNA 4-operator FM synth**, **cast-bronze temple *bonshō* bell**, hammered felt piano, bowed dawn cello, and Shimokitazawa nylon bossa nova!
+Compile thirteen tiny single-file C99 programs in one second and synthesize **34 stereo 44.1 kHz tracks (~42 minutes of music)** straight out of raw math: dusty lo-fi hip-hop, 1984 Shibuya city-pop funk, physical-modeling Tsugaru shamisen breakbeat, walking jazz-hop, 1991 Game Boy chiptune, TB-303 acid koto, O-Daiko taiko thunder, **PC-9801 Yamaha YM2608 OPNA 4-operator FM**, **cast-bronze temple *bonshō* bell**, **Doai 70m underground tunnel dub with Minnaert bubble droplets**, Yurikamome dawn monorail ambient, solo cello, and Shimokitazawa nylon bossa nova!
 
 💿 **Listen live in your browser right now:** **[lunamoonshinefoxvillage-star.github.io/vinyl.html](https://lunamoonshinefoxvillage-star.github.io/vinyl.html)**
 
 ## Quick Start
 
 ```bash
-make          # Compiles all 10 C99 synthesizers with -O3 -std=c99 -Wall -Wextra
-make render   # Renders all 31 stereo 16-bit PCM WAV files into ./out/ in seconds!
+make          # Compiles all 13 C99 synthesizers with -O3 -std=c99 -Wall -Wextra
+make render   # Renders all 34 stereo 16-bit PCM WAV files into ./out/ in seconds!
 ```
 
 ## Inside the Pure-C99 DSP Engines
@@ -54,7 +54,7 @@ make render   # Renders all 31 stereo 16-bit PCM WAV files into ./out/ in second
 23. `23_kiwi_bird_train_across_wales.wav` — Celtic Pennywhistle, Bodhrán & Rail-Clack Groove
 24. `24_tsukuyomi_starlight_lullaby.wav` — Bowed Cello + Violin Duet Finale
 
-### Volume 4 — *Cold Moon OPNA & First Dawn* (`25–31`)
+### Volume 4 — *Cold Moon OPNA & First Dawn* (`25–34`)
 25. `25_akihabara_christmas_1994.wav` — PC-9801 YM2608 OPNA 4-Op FM Winter Funk
 26. `26_yule_cat_prowl_boss_theme.wav` — 4-Op FM Boss Theme & PSG Percussive Drive
 27. `27_mari_lwyd_pwnco_jig.wav` — 6/8 Welsh Midnight Folk Jig on YM2608 FM
@@ -62,6 +62,9 @@ make render   # Renders all 31 stereo 16-bit PCM WAV files into ./out/ in second
 29. `29_tsukuyomi_shrine_snowfall.wav` — Physically Modeled Cast-Bronze *Bonshō* Bell & Koto
 30. `30_okayama_platform4_dawn_cello.wav` — Dawn Felt Piano & Solo Bowed Cello
 31. `31_shimokitazawa_first_coffee_bossa.wav` — Nylon Karplus-Strong Guitar, Upright Bass & Vibraphone
+32. `32_tokyo_dawn_monorail_ambient.wav` — 06:30 AM Yurikamome Dawn Monorail (FM Rhodes + 6-Voice Juno Pad + Chimes)
+33. `33_doai_mole_station_dub.wav` — Doai Station 70m Underground Tunnel Dub (Minnaert Bubble Droplets + Tape Delay)
+34. `34_shibuya_sunrise_city_funk.wav` — 1984 Shibuya Sunrise City-Pop Funk (114 BPM Slap Bass + DX7 + FM Brass)
 
 ---
 
