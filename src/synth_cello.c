@@ -126,7 +126,7 @@ int main(void) {
                 tgt_hz = mhz(mnote);
                 float att = nt < 0.65f ? (float)(nt / 0.65f) : 1.0f;
                 float rel = (ndur - nt) < 0.85f ? (float)((ndur - nt) / 0.85f) : 1.0f;
-                /* Soft enough to sneak past the night-train conductor's ears! */
+                /* Soft enough to sneak past the stationmaster's ears! */
                 float swell = 0.82f + 0.18f * sinf((float)(PI * nt / ndur));
                 env_c = att * rel * swell;
             }
@@ -149,7 +149,7 @@ int main(void) {
         body.lp2 += (body.lp1 - body.lp2) * 0.072f;
         float cello = body.lp2 * 0.72f;
 
-        /* Goodnight, crazy village. Even you, night-owl! */
+        /* Goodnight, crazy village. Even you, NIGHT-OWL! */
         int di = ((int)(t / 15.0)) % 4;
         d_ph0 += 2.0f * (float)PI * mhz(drones[di][0]) * (float)dt;
         d_ph1 += 2.0f * (float)PI * mhz(drones[di][1]) * (float)dt;

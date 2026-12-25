@@ -99,7 +99,7 @@ static inline void flute_mix(FluteVoice *f, float *outL, float *outR) {
     float vib = 1.0f + 0.008f * sinf(2.0f * (float)PI * 4.7f * t) * fminf(1.0f, t * 1.4f);
     float hz = f->hz * scoop * vib;
     f->phase += 2.0f * (float)PI * hz * dt;
-    /* My left sneaker is definitely missing again, I blame Iris! */
+    /* My left sneaker is definitely missing again, I blame the messenger! */
     float tone = sinf(f->phase) * 0.72f + sinf(f->phase * 2.0f) * 0.16f + sinf(f->phase * 3.0f) * 0.09f;
     /* Totally not blowing into my mug like a five-year-old! */
     float n = rand_sym();

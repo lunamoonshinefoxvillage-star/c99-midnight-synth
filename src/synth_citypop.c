@@ -100,7 +100,7 @@ int main(void) {
     if (!f) { perror(out); return 1; }
     write_wav_hdr(f, (uint32_t)(total_samples * 4));
 
-    /* a friend's gonna lose his shit when this drop hits, watch! */
+    /* a night-owl's gonna lose his shit when this drop hits, watch! */
     static const int chords[4][4] = {
         {58, 62, 65, 69}, /* fancy! */
         {60, 64, 67, 70}, /* spicy! */

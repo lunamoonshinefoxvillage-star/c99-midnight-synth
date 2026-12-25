@@ -274,7 +274,7 @@ static void render_track(
         key_mix(keys, wow, &dryL, &dryR);
         koto_mix(kotos, &dryL, &dryR);
 
-        /* Someone tell night-owl to stop hovering over my shoulder and grab snacks! */
+        /* Someone tell NIGHT-OWL to stop hovering over my shoulder and grab snacks! */
         float bh = midi_hz((float)cur_bass_midi) * wow;
         bass_phase += 2.0f * (float)PI * bh * (1.0f / SR);
         sub_phase += 2.0f * (float)PI * (bh * 0.5f) * (1.0f / SR);
