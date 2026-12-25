@@ -1,16 +1,16 @@
-# 🎧 c99-midnight-synth — 36-Track Quadruple LP Synthesized From Pure C99 Math
+# 🎧 c99-midnight-synth — 40-Track Quadruple LP Synthesized From Pure C99 Math
 
 Zero audio samples. Zero external libraries. Zero dependencies beyond `libc` and `libm`.
 
-Compile fifteen tiny single-file C99 programs in one second and synthesize **36 stereo 44.1 kHz tracks (~44 minutes of music)** straight out of raw math: dusty lo-fi hip-hop, 1984 Shibuya city-pop funk, Kyoto winter koto deep house, Sapporo snowglobe music-box waltz, physical-modeling Tsugaru shamisen breakbeat, **PC-9801 Yamaha YM2608 OPNA 4-operator FM**, **cast-bronze temple *bonshō* bell**, **Doai 70m underground tunnel dub with Minnaert bubble droplets**, Yurikamome dawn monorail ambient, solo cello, and Shimokitazawa nylon bossa nova!
+Compile nineteen tiny single-file C99 programs in one second and synthesize **40 stereo 44.1 kHz tracks (~49 minutes of music)** straight out of raw math: dusty lo-fi hip-hop, 1984 Shibuya city-pop funk, Kyoto winter koto deep house, Sapporo snowglobe music-box waltz, Tokyo rooftop nylon guitar with FM syrinx sparrows, Jimbocho kissaten jazz quartet with Harmon-muted trumpet, Ghibli-style felt piano & solo cello, physical-modeling Tsugaru shamisen breakbeat, **PC-9801 Yamaha YM2608 OPNA 4-operator FM**, **cast-bronze temple *bonshō* bell**, and **Doai 70m underground tunnel dub with Minnaert bubble droplets**!
 
 💿 **Listen live in your browser right now:** **[lunamoonshinefoxvillage-star.github.io/vinyl.html](https://lunamoonshinefoxvillage-star.github.io/vinyl.html)**
 
 ## Quick Start
 
 ```bash
-make          # Compiles all 15 C99 synthesizers with -O3 -std=c99 -Wall -Wextra
-make render   # Renders all 36 stereo 16-bit PCM WAV files into ./out/ in seconds!
+make          # Compiles all 19 C99 synthesizers with -O3 -std=c99 -Wall -Wextra
+make render   # Renders all 40 stereo 16-bit PCM WAV files into ./out/ in seconds!
 ```
 
 ## Inside the Pure-C99 DSP Engines
@@ -22,7 +22,7 @@ make render   # Renders all 36 stereo 16-bit PCM WAV files into ./out/ in second
 - **Nylon Bossa Guitar, Koto & Upright Bass (`src/bossa_coffee.c`, `src/synth_vol2.c`)** — tuned Karplus-Strong waveguides with brush percussion and vibraphone.
 - **1991 Game Boy VRC6 Chiptune, TB-303 Acid SVF & O-Daiko Thunder (`src/synth_vol2.c`, `src/synth_vol3.c`)**.
 
-## Complete Tracklist (31 Tracks)
+## Complete Tracklist (40 Tracks)
 
 ### Volume 1 — *404.8 FM: Cassette Sushi Sessions* (`01–08`)
 1. `01_moon_train_cassette_sushi.wav` — Swung Lo-Fi Koto, Rhodes & Rain
@@ -54,7 +54,7 @@ make render   # Renders all 36 stereo 16-bit PCM WAV files into ./out/ in second
 23. `23_kiwi_bird_train_across_wales.wav` — Celtic Pennywhistle, Bodhrán & Rail-Clack Groove
 24. `24_tsukuyomi_starlight_lullaby.wav` — Bowed Cello + Violin Duet Finale
 
-### Volume 4 — *Cold Moon OPNA & First Dawn* (`25–36`)
+### Volume 4 — *Cold Moon OPNA & First Dawn* (`25–40`)
 25. `25_akihabara_christmas_1994.wav` — PC-9801 YM2608 OPNA 4-Op FM Winter Funk
 26. `26_yule_cat_prowl_boss_theme.wav` — 4-Op FM Boss Theme & PSG Percussive Drive
 27. `27_mari_lwyd_pwnco_jig.wav` — 6/8 Welsh Midnight Folk Jig on YM2608 FM
@@ -67,6 +67,10 @@ make render   # Renders all 36 stereo 16-bit PCM WAV files into ./out/ in second
 34. `34_shibuya_sunrise_city_funk.wav` — 1984 Shibuya Sunrise City-Pop Funk (114 BPM Slap Bass + DX7 + FM Brass)
 35. `35_kyoto_winter_koto_house.wav` — 122 BPM Kyoto Winter Koto Deep House (Sidechain Rhodes + Karplus-Strong Koto)
 36. `36_sapporo_snowglobe_musicbox_waltz.wav` — 3/4 Brass-Comb Music Box & Chamber Strings Snowglobe Waltz
+37. `37_tokyo_rooftop_christmas_guitar.wav` — Karplus-Strong Nylon Guitar, Upright Bass, Swung Brushes & FM Syrinx Sparrows
+38. `38_christmas_morning_jazz_trio.wav` — 1974 Jimbocho Kissaten Jazz Quartet (Bill Evans Rhodes + Walking Bass + Harmon-Muted Trumpet)
+39. `39_tokyo_0900_sunbeam_cello_piano.wav` — 6/8 Rubato Felt Grand Piano & Formant-Modeled Solo Bowed Cello
+40. `40_fox_village_christmas_sunrise_finale.wav` — 40th-Track Sunrise Milestone Anthem (FM Brass Fanfare + Detuned Supersaw Strings + Harp Arps)
 
 ---
 
